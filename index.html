@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Portfolio Rafiq</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+<h2 class="logo">RafiqDev</h2>
+
+<ul class="menu">
+
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skill">Skill</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</nav>
+
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<img src="foto.jpg" class="profile">
+
+<h1 class="typing">Halo Saya Rafiq</h1>
+
+<p>Mahasiswa & Web Developer</p>
+
+<button class="btn">Hubungi Saya</button>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section class="about animate" id="about">
+
+<h2>Tentang Saya</h2>
+
+<p>
+Saya adalah mahasiswa yang sedang belajar Web Programming
+dan tertarik membuat website modern menggunakan HTML CSS dan JavaScript.
+</p>
+
+</section>
+
+
+<!-- SKILL -->
+
+<section class="skill animate" id="skill">
+
+<h2>Skill Saya</h2>
+
+<div class="skill-container">
+
+<div class="card">HTML</div>
+
+<div class="card">CSS</div>
+
+<div class="card">JavaScript</div>
+
+<div class="card">Python</div>
+
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact animate" id="contact">
+
+<h2>Contact</h2>
+
+<p>Email : rafiq@email.com</p>
+
+<p>Instagram : @rafiqdev</p>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>© 2026 RafiqDev</p>
+
+</footer>
+
+
+<script>
+
+const observer = new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add("show");
+}
+});
+});
+
+document.querySelectorAll(".animate").forEach(el=>{
+observer.observe(el);
+});
+
+</script>
+
+</body>
+
+</html>
